@@ -1,0 +1,16 @@
+[package]
+name = "media-report-mailer"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/report_delivery.rs"
+
+[[bin]]
+name = "media-report-mailer"
+path = "src/main.rs"
+
+[dev-dependencies]
+
+[dependencies]
+ureq = { version = "2", features = ["json", "tls"] }
